@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 78">
+ <defs>
+  <linearGradient id="helmet" x1="0" x2="0.3" y1="0" y2="1"><stop stop-color="#ffe584"/><stop offset=".68" stop-color="#f8b239"/><stop offset="1" stop-color="#df7c18"/></linearGradient>
+ </defs>
+ <g stroke="#143557" stroke-linejoin="round" stroke-width=".9">
+  <path d="M8 60 30 17l26 13 24-13 22 43-48 11z" fill="#214a6d"/>
+  <path d="m22 53 32-32 31 33-30 4z" fill="#4f84aa"/><path d="M54 21 44 52h22z" fill="#356090"/>
+  <path d="m10 60 44-10 47 10-47 12z" fill="#0f2d50"/>
+  <path d="m3 57 51-13 53 13-4 5-49-9-48 10z" fill="#27608e"/>
+  <path d="M55 46 34 40 8 10l39 18z" fill="#fac15c" stroke="#b67326"/>
+  <path d="m55 46 20-6 25-30-39 18z" fill="#fac15c" stroke="#b67326"/>
+  <path d="m8 10 47 36-8-18zM100 10 55 46l6-18z" fill="#ffe994" stroke="none"/>
+ </g>
+ <path d="M109 40c11 0 22-4 28-11 9-11 15 9 0 16-14-7-10-27 0-16 7 8 14 11 28 11" stroke="#bd4937" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+ <g stroke="#ae6219" stroke-linejoin="round">
+  <path d="M188 58c-2-30 13-45 36-45 24 0 39 16 39 44l-45 9z" fill="url(#helmet)" />
+  <path d="m188 54 49 1 28-5 2 9-32 7-49-5-10-3 14-3" fill="#e2921b"/>
+  <path d="M195 52q-1-30 26-40l9 1q-27 7-23 40" fill="#ffcf5a"/>
+  <path d="M188 51q27 6 57-1l18-3 1 6-29 8-32 2-31-6z" fill="#ffcf50"/>
+  <path d="m172 57 29 3 36-3-15 7-30 2z" fill="#fff0a1"/>
+  <path d="M238 47v11l9-3v-9z" fill="#f1a222"/>
+  <g fill="none" stroke="#955319" stroke-linecap="round" stroke-width="2.5"><path d="M238 33h5m-12 1h2m14-2h3"/></g>
+  <path d="M216 21q-12 7-13 22m17-19q-4 3-6 8" stroke-width="2.2" stroke="#fff6bc" fill="none" stroke-linecap="round"/>
+ </g>
+</svg>

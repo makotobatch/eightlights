@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 145">
+<defs>
+  <linearGradient id="silk" gradientTransform="rotate(90 .5 .5)">
+    <stop stop-color="#ee580e"/><stop offset=".12" stop-color="#ff8930"/><stop offset=".38" stop-color="#ffab3f"/><stop offset=".82" stop-color="#ffd361"/><stop offset="1" stop-color="#ff992b"/>
+  </linearGradient>
+  <radialGradient id="edge" cx=".47" cy=".65" r=".69">
+    <stop stop-color="#fffcd1"/><stop offset=".28" stop-color="#ffec85" stop-opacity=".8"/><stop offset=".62" stop-color="#ffb521" stop-opacity=".09"/><stop offset="1" stop-color="#c83b06" stop-opacity=".87"/>
+  </radialGradient>
+  <linearGradient id="right"><stop stop-color="#bd2d07" stop-opacity="0"/><stop offset="1" stop-color="#a42d06" stop-opacity=".69"/></linearGradient>
+  <radialGradient id="fire"><stop stop-color="#fff"/><stop offset=".72" stop-color="#fff394"/><stop offset="1" stop-color="#ffd249" stop-opacity=".01"/></radialGradient>
+  <linearGradient id="rim" gradientTransform="rotate(90 .5 .5)"><stop stop-color="#8c3305"/><stop offset=".6" stop-color="#ff7c08"/><stop offset="1" stop-color="#ffe891"/></linearGradient>
+  <path id="body" d="M7 19Q10 6 26 5Q54 1 81 8Q93 11 94 27L89 81 74 123Q53 135 24 124L11 84Z"/>
+  <clipPath id="cut"><use href="#body"/></clipPath>
+  <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse"><path d="m1 2 4 1m3 6 6-.4M7 5l4-.4m-8 5 2 2" stroke-width=".5" stroke="#9e4116" fill="none" opacity=".35"/></pattern>
+</defs>
+<use href="#body" fill="url(#silk)" stroke="#fb852e" stroke-width="1.2"/>
+<g clip-path="url(#cut)">
+  <use href="#body" fill="url(#edge)"/>
+  <path d="M70 8 67 80l-5 54 17-7 22-66L89 4Z" fill="url(#right)"/>
+  <path d="M9 14l14-6 4 70 9 53-25-6Z" fill="#df470b" opacity=".23"/>
+  <path d="M22 7l5 68 8 53M71 7l-4 68-5 54M9 17q37-9 84 4M13 86q32-7 76-2" fill="none" stroke="#ffd279" stroke-width="1.2" opacity=".48"/>
+  <path d="M91 45q-7 50-15 66M19 95 8 22M52 56 50 7" opacity=".24" stroke="#e35307" fill="none"/>
+  <use href="#body" fill="url(#grain)"/>
+  <ellipse cx="48" cy="107" rx="36" ry="46" fill="url(#fire)"/>
+</g>
+<ellipse cx="49" cy="124" rx="25.3" ry="6.2" fill="url(#rim)" stroke="#ffb339" stroke-width="1.7"/>
+<ellipse cx="49" cy="122" rx="13" ry="7" fill="url(#fire)"/>
+<path d="M49 123q-6-4-.5-14 7 10 .5 14" fill="#fffde0"/>
+<path d="M28 131q19 4 42-1" stroke="#ffca76" fill="none" opacity=".5"/>
+</svg>
